@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SnapBooth – Informasi dan Reservasi Studio Photobooth</title>
+  <meta name="description" content="SnapBooth: studio photobooth dengan berbagai paket dan backdrop. Reservasi sesi foto online.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg sb-nav fixed-top">
+    <div class="container">
+      <a class="navbar-brand sb-logo" href="#beranda">SnapBooth</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#paket">Paket</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cara">Cara Reservasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#info">Info Studio</a></li>
+          <li class="nav-item"><a class="btn btn-snap btn-sm" href="#reservasi">Reservasi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="beranda" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h1 class="hero-title">Empat frame, satu sesi, kenangan yang bisa dipegang.</h1>
+          <p class="lead">SnapBooth adalah studio photobooth self-service. Pilih paket dan backdrop, booking jam sesimu, lalu datang dan bergaya. Hasil cetak langsung jadi.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#reservasi" class="btn btn-snap btn-lg">Reservasi sesi</a>
+            <a href="#paket" class="btn btn-outline-snap btn-lg">Lihat paket</a>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex justify-content-center">
+          <div class="strip" aria-label="Contoh strip foto">
+            <img src="images/classic.svg" alt="Frame foto backdrop lingkaran navy dan kuning">
+            <img src="images/duo.svg" alt="Frame foto backdrop pink dengan bentuk hati">
+            <img src="images/retro.svg" alt="Frame foto backdrop garis merah dan kuning">
+            <img src="images/squad.svg" alt="Frame foto backdrop tosca dengan titik-titik putih">
+            <span class="strip-label">SnapBooth</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKET -->
+ <!-- PAKET -->
+<section id="paket" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Pilih paket sesi</h2>
+    <p class="section-sub">Semua paket sudah termasuk cetak strip dan file digital.</p>
+    <div class="row g-3 g-md-4">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card sb-card h-100">
+          <img src="images/classic.svg" class="card-img-top" alt="Backdrop Classic Strip">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h5">Classic Strip</h3>
+            <p class="card-text">Satu orang, empat pose, backdrop navy klasik.</p>
+            <div class="card-foot">
+              <div class="price">Rp35.000 <small>/ sesi</small></div>
+              <a href="#reservasi" class="btn btn-snap btn-pilih" aria-label="Pilih paket Classic Strip">
+                <span class="pilih-teks">Pilih paket</span>
+                <span class="pilih-panah" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card sb-card h-100">
+          <img src="images/duo.svg" class="card-img-top" alt="Backdrop Duo Date warna pink">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h5">Duo Date</h3>
+            <p class="card-text">Untuk berdua. Backdrop pink dengan properti hati.</p>
+            <div class="card-foot">
+              <div class="price">Rp55.000 <small>/ sesi</small></div>
+              <a href="#reservasi" class="btn btn-snap btn-pilih" aria-label="Pilih paket Duo Date">
+                <span class="pilih-teks">Pilih paket</span>
+                <span class="pilih-panah" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card sb-card h-100">
+          <img src="images/squad.svg" class="card-img-top" alt="Backdrop Squad Pack warna tosca">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h5">Squad Pack</h3>
+            <p class="card-text">Maks. 6 orang, plus 2 strip cetak untuk teman.</p>
+            <div class="card-foot">
+              <div class="price">Rp95.000 <small>/ sesi</small></div>
+              <a href="#reservasi" class="btn btn-snap btn-pilih" aria-label="Pilih paket Squad Pack">
+                <span class="pilih-teks">Pilih paket</span>
+                <span class="pilih-panah" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6">
+        <div class="card sb-card h-100">
+          <img src="images/retro.svg" class="card-img-top" alt="Backdrop Retro Film garis merah kuning">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h5">Retro Film</h3>
+            <p class="card-text">Filter hitam putih atau film hangat ala 90-an.</p>
+            <div class="card-foot">
+              <div class="price">Rp45.000 <small>/ sesi</small></div>
+              <a href="#reservasi" class="btn btn-snap btn-pilih" aria-label="Pilih paket Retro Film">
+                <span class="pilih-teks">Pilih paket</span>
+                <span class="pilih-panah" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-12 col-lg-6">
+        <div class="card sb-card h-100">
+          <img src="images/grad.svg" class="card-img-top" alt="Backdrop Graduation Set bentuk lengkung ungu">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h5">Graduation Set</h3>
+            <p class="card-text">Backdrop lengkung ungu dan properti toga.</p>
+            <div class="card-foot">
+              <div class="price">Rp75.000 <small>/ sesi</small></div>
+              <a href="#reservasi" class="btn btn-snap btn-pilih" aria-label="Pilih paket Graduation Set">
+                <span class="pilih-teks">Pilih paket</span>
+                <span class="pilih-panah" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CARA RESERVASI -->
+  <section id="cara" class="py-5 bg-ink">
+    <div class="container">
+      <h2 class="section-title text-white">Cara reservasi</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <ol class="steps">
+            <li>Pilih paket dan backdrop yang kamu mau.</li>
+            <li>Isi formulir reservasi di bawah dengan tanggal dan jam sesi.</li>
+            <li>Tunggu konfirmasi lewat email dari kami.</li>
+            <li>Datang 10 menit sebelum sesi, lalu mulai foto.</li>
+          </ol>
+        </div>
+        <div class="col-lg-6">
+          <div class="alert alert-warning sb-alert mb-0" role="alert">
+            <strong>Perhatian:</strong> reservasi akan dibatalkan otomatis jika kamu terlambat lebih dari 15 menit.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO STUDIO -->
+  <section id="info" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Info studio</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h3 class="h5">Jam buka</h3>
+          <ul class="info-list">
+            <li>Senin – Jumat: 10.00 – 20.00 WIB</li>
+            <li>Sabtu – Minggu: 09.00 – 22.00 WIB</li>
+            <li>Hari libur nasional: 11.00 – 21.00 WIB</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3 class="h5">Fasilitas</h3>
+          <ul class="info-list">
+            <li>Properti foto gratis (topi, kacamata, bingkai)</li>
+            <li>Cetak strip 2x6 inci instan</li>
+            <li>File digital dikirim lewat email</li>
+            <li>Ruang tunggu dan cermin rias</li>
+          </ul>
+        </div>
+        <div class="col-12">
+          <p class="mb-0">Alamat: Jl. Raya Sawangan No. 12, Kota Depok. Hubungi kami di <a href="mailto:halo@snapbooth.id">halo@snapbooth.id</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVASI -->
+  <section id="reservasi" class="py-5 bg-soft">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="section-title">Reservasi sesi</h2>
+          <p class="section-sub">Semua kolom bertanda * wajib diisi.</p>
+          <div id="notif"></div>
+          <form id="formReservasi" class="sb-form" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nama" class="form-label">Nama lengkap *</label>
+                <input type="text" class="form-control" id="nama" name="nama" required minlength="3">
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email *</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="col-md-6">
+                <label for="paketPilih" class="form-label">Paket *</label>
+                <select class="form-select" id="paketPilih" name="paket" required>
+                  <option value="" selected disabled>Pilih paket</option>
+                  <option>Classic Strip</option>
+                  <option>Duo Date</option>
+                  <option>Squad Pack</option>
+                  <option>Retro Film</option>
+                  <option>Graduation Set</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="tanggal" class="form-label">Tanggal sesi *</label>
+                <input type="date" class="form-control" id="tanggal" name="tanggal" required>
+              </div>
+              <div class="col-12">
+                <span class="form-label d-block">Jam sesi *</span>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="jam" id="jam1" value="Pagi" required>
+                  <label class="form-check-label" for="jam1">Pagi (09.00–12.00)</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="jam" id="jam2" value="Siang">
+                  <label class="form-check-label" for="jam2">Siang (12.00–16.00)</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="jam" id="jam3" value="Malam">
+                  <label class="form-check-label" for="jam3">Malam (16.00–22.00)</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <label for="catatan" class="form-label">Catatan (opsional)</label>
+                <textarea class="form-control" id="catatan" name="catatan" rows="3" placeholder="Contoh: jumlah orang, tema khusus"></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="setuju" required>
+                  <label class="form-check-label" for="setuju">Saya setuju dengan <a href="#" data-bs-toggle="modal" data-bs-target="#modalSyarat">ketentuan reservasi</a> *</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-snap btn-lg">Kirim reservasi</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL -->
+<div class="modal fade" id="modalSyarat" tabindex="-1" aria-labelledby="judulSyarat" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content sb-modal">
+      <div class="modal-header">
+        <h2 class="modal-title h5" id="judulSyarat">Ketentuan reservasi</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Satu sesi berdurasi 15 menit.</li>
+          <li>Jadwal bisa diubah paling lambat 1 hari sebelum sesi.</li>
+          <li>Keterlambatan lebih dari 15 menit membatalkan reservasi.</li>
+          <li>Properti yang rusak karena kelalaian menjadi tanggung jawab pengunjung.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-snap" data-bs-dismiss="modal">Saya mengerti</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="sb-footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <span class="sb-logo">SnapBooth</span>
+    <small>&copy; 2026 SnapBooth. Proyek UAS Desain Web, Teknik Informatika, Universitas Pancasila.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const form = document.getElementById('formReservasi');
+  const notif = document.getElementById('notif');
+  document.getElementById('tanggal').min = new Date().toISOString().split('T')[0];
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    form.classList.add('was-validated');
+    if (!form.checkValidity()) return;
+    const nama = document.getElementById('nama').value;
+    notif.innerHTML = '<div class="alert alert-success alert-dismissible sb-alert" role="alert">Terima kasih, ' +
+      nama.replace(/[<>&]/g, '') + '. Reservasimu sudah kami terima. Konfirmasi dikirim ke email.' +
+      '<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button></div>';
+    form.reset();
+    form.classList.remove('was-validated');
+    notif.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+</body>
+</html>

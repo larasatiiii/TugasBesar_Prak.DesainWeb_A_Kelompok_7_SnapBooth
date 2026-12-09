@@ -1,0 +1,226 @@
+/* ===== SnapBooth – custom CSS ===== */
+:root {
+  --ink: #1B1F3B;      /* navy tinta */
+  --flash: #FFD23F;    /* kuning lampu flash */
+  --curtain: #D7263D;  /* merah tirai booth */
+  --paper: #FFFFFF;
+  --soft: #F1EFFF;     /* lavender muda */
+  --radius: 14px;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, .sb-logo {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+a { color: var(--curtain); }
+
+/* ----- Navbar ----- */
+.sb-nav {
+  background: var(--ink);
+  border-bottom: 4px solid var(--flash);
+}
+.sb-logo { font-weight: 800; font-size: 1.4rem; color: var(--flash) !important; text-decoration: none; }
+.sb-nav .nav-link { color: #fff; font-weight: 500; }
+.sb-nav .nav-link:hover, .sb-nav .nav-link:focus { color: var(--flash); }
+.sb-nav .navbar-toggler { border-color: var(--flash); }
+.sb-nav .navbar-toggler-icon { filter: invert(1); }
+
+/* ----- Tombol ----- */
+.btn-snap {
+  background: var(--flash);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  font-weight: 700;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform .15s, box-shadow .15s;
+}
+.btn-snap:hover, .btn-snap:focus-visible {
+  background: var(--flash);
+  color: var(--ink);
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+.btn-outline-snap {
+  background: transparent;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+.btn-outline-snap:hover { background: var(--ink); color: #fff; }
+.sb-nav .btn-snap { box-shadow: none; border-color: var(--flash); }
+
+/* ----- Hero ----- */
+.hero {
+  padding: 8.5rem 0 4.5rem;
+  background: var(--soft);
+}
+.hero-title {
+  font-weight: 800;
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  line-height: 1.05;
+  margin-bottom: 1.2rem;
+}
+.hero .lead { max-width: 52ch; margin-bottom: 1.6rem; }
+
+/* strip foto: elemen khas halaman */
+.strip {
+  background: #fff;
+  padding: 14px 14px 40px;
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  transform: rotate(4deg);
+  position: relative;
+}
+.strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--ink); }
+.strip-label {
+  position: absolute; bottom: 10px; left: 0; right: 0;
+  text-align: center; font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800; font-size: .95rem;
+}
+
+/* ----- Judul seksi ----- */
+.section-title { font-weight: 800; font-size: clamp(1.7rem, 3.5vw, 2.4rem); }
+.section-sub { margin-bottom: 2rem; opacity: .8; }
+
+/* ----- Card ----- */
+.sb-card {
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 5px 5px 0 var(--ink);
+  transition: transform .2s;
+}
+.sb-card:hover { transform: translateY(-4px); }
+.sb-card .card-img-top { aspect-ratio: 3 / 2; object-fit: cover; border-bottom: 2px solid var(--ink); }
+.price { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--curtain); }
+.price small { font-family: 'DM Sans', sans-serif; font-size: .85rem; font-weight: 400; color: var(--ink); }
+
+/* ----- Cara reservasi ----- */
+.bg-ink { background: var(--ink); color: #fff; }
+.steps { counter-reset: langkah; list-style: none; padding: 0; margin: 0; }
+.steps li {
+  counter-increment: langkah;
+  position: relative;
+  padding: .2rem 0 1.1rem 3.2rem;
+}
+.steps li::before {
+  content: counter(langkah);
+  position: absolute; left: 0; top: 0;
+  width: 2.3rem; height: 2.3rem;
+  display: grid; place-items: center;
+  background: var(--flash); color: var(--ink);
+  font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
+  border-radius: 50%;
+}
+
+/* ----- Info ----- */
+.info-list { padding-left: 1.2rem; }
+.info-list li::marker { color: var(--curtain); }
+
+/* ----- Form ----- */
+.bg-soft { background: var(--soft); }
+.sb-form {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+.form-control, .form-select { border: 2px solid var(--ink); border-radius: 10px; }
+.form-control:focus, .form-select:focus, .form-check-input:focus {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 .2rem var(--flash);
+}
+.form-check-input:checked { background-color: var(--ink); border-color: var(--ink); }
+
+/* ----- Alert & Modal ----- */
+.sb-alert { border: 2px solid var(--ink); border-radius: var(--radius); color: var(--ink); }
+.sb-modal { border: 2px solid var(--ink); border-radius: var(--radius); }
+.sb-modal .modal-header { background: var(--flash); border-bottom: 2px solid var(--ink); }
+
+/* ----- Footer ----- */
+.sb-footer { background: var(--ink); color: #fff; padding: 1.5rem 0; border-top: 4px solid var(--flash); }
+
+/* ----- Responsif ----- */
+@media (max-width: 575.98px) {
+  .hero { padding-top: 7rem; }
+  .strip { width: 180px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ----- Footer kartu: harga + tombol ----- */
+.card-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .6rem;
+}
+.card-foot .price { margin: 0; }
+
+/* panah disembunyikan di desktop, teks ditampilkan */
+.btn-pilih .pilih-panah { display: none; }
+
+/* ----- Kartu horizontal di HP ----- */
+@media (max-width: 575.98px) {
+  .sb-card {
+    flex-direction: row;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  .sb-card:hover { transform: none; }
+
+  .sb-card .card-img-top {
+    width: 96px;
+    flex-shrink: 0;
+    aspect-ratio: auto;       /* timpa 3/2 dari desktop */
+    align-self: stretch;      /* gambar setinggi kartu */
+    border-bottom: 0;
+    border-right: 2px solid var(--ink);
+    border-radius: 0;
+  }
+
+  .sb-card .card-body {
+    min-width: 0;
+    padding: .7rem .8rem;
+  }
+  .sb-card .card-title { font-size: 1rem; margin-bottom: .2rem; }
+  .sb-card .card-text  { font-size: .8rem; line-height: 1.35; margin-bottom: .5rem; }
+
+  /* harga kiri, tombol bulat kanan */
+  .card-foot {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .price { font-size: 1.05rem; }
+
+  .btn-pilih {
+    width: 2rem; height: 2rem;
+    padding: 0;
+    flex-shrink: 0;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    box-shadow: none;
+    font-size: 1.2rem; line-height: 1;
+  }
+  .btn-pilih .pilih-teks  { display: none; }
+  .btn-pilih .pilih-panah { display: block; }
+}

@@ -26,6 +26,7 @@ Proyek UAS Desain Web, Teknik Informatika, Universitas Pancasila.
 ```
 snapbooth/
 ├── index.html
+├── laporan/         # berisi file pdf dan ppt
 ├── README.md
 ├── css/
 │   └── style.css
